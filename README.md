@@ -6,7 +6,7 @@
 
 **OPERATIONS RESEARCH · OPTIMIZATION · AI**
 
-[![KAGGLE](https://img.shields.io/badge/KAGGLE-SONGYINSHENG-9C2029?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/songyinsheng)
+[![KAGGLE](https://img.shields.io/badge/KAGGLE-ALAN%20SONG-9C2029?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/songyinsheng)
 
 </div>
 
