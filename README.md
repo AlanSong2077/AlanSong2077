@@ -2,7 +2,7 @@
 
 # ALAN SONG
 
-<img src="./rpd-battle.gif" width="100%" alt="Survival horror pixel-art action scene: survivors fighting a zombie horde">
+<img src="./rpd-battle-v2.gif" width="100%" alt="Survival horror pixel-art action scene: survivors fighting a zombie horde">
 
 **OPERATIONS RESEARCH · OPTIMIZATION · AI**
 
