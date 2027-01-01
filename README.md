@@ -2,7 +2,7 @@
 
 # ALAN SONG
 
-<img src="./survival-horror-banner.png" width="100%" alt="Survival horror pixel-art action scene: survivors fighting a zombie horde">
+<img src="./survival-horror-banner-v2.png" width="100%" alt="Survival horror pixel-art action scene: survivors fighting a zombie horde">
 
 **OPERATIONS RESEARCH · OPTIMIZATION · AI**
 
@@ -36,6 +36,6 @@ Mathematical Programming · Machine Learning · Agent Systems
 
 **MODEL. OPTIMIZE. SURVIVE.**
 
-<sub>Resident Evil 2 Remake avatar pixel artwork by <a href="https://mastodon.world/@rachels_ham/110334384402826416">Rachels_Ham</a>.</sub>
+<sub>R.P.D. emblem from <a href="https://www.pngitem.com/middle/immwJm_re2-remake-rpd-logo-raccoon-city-police-logo/">Resident Evil 2 Remake</a>.</sub>
 
 </div>
