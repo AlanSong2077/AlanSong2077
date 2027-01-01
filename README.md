@@ -1,42 +1,52 @@
-# Alan Song
+<div align="center">
 
-**Operations Research & Algorithm Engineer** · **AI Research**
+# ALAN SONG
 
-I build optimization and machine learning systems for complex decision-making problems. My interests are in turning mathematical models into scalable algorithms, and evaluating them with reproducible experiments.
+**OPERATIONS RESEARCH · OPTIMIZATION · AI**
 
-[![Kaggle](https://img.shields.io/badge/Kaggle-songyinsheng-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/songyinsheng)
-[![GitHub](https://img.shields.io/badge/GitHub-AlanSong2077-181717?style=flat-square&logo=github)](https://github.com/AlanSong2077)
+<a href="https://mastodon.world/@rachels_ham/110334384402826416"><img src="https://s3.eu-central-2.wasabisys.com/mastodonworld/media_attachments/files/110/334/375/125/618/184/original/3b87d8fcef05f5d9.png" width="100%" alt="Resident Evil 2 Remake — pixel artwork by Rachels_Ham"></a>
 
----
+<sub>Resident Evil 2 Remake pixel artwork by <a href="https://mastodon.world/@rachels_ham/110334384402826416">Rachels_Ham</a></sub>
 
-## Research interests
+[![Kaggle](https://img.shields.io/badge/KAGGLE-SONGYINSHENG-8B2026?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/songyinsheng)
 
-| Domain | Focus |
-| :--- | :--- |
-| **Operations research** | Mathematical programming, combinatorial optimization, large-scale decision systems |
-| **Machine learning** | Automated feature engineering, feature selection, recommender systems |
-| **Agentic AI** | LLM agents, memory, retrieval, cost-aware tool orchestration |
-| **AI for science** | Reproducible experimentation, data-efficient modeling, quantum circuit compilation |
-
-## Selected engineering projects
-
-| Project | Description |
-| :--- | :--- |
-| [**ADSLD**](https://github.com/AlanSong2077/ADSLD-Src-Code) | Large-scale linear programming in multi-order fulfillment |
-| [**Delivery Dispatch Simulation**](https://github.com/AlanSong2077/Delivery-dispatch-algorithm-simulation) | Simulation and comparison of delivery dispatch algorithms |
-| [**BayesWait**](https://github.com/AlanSong2077/BayesWait) | Cost-aware polling for AI agent tool calls |
-| [**BizMind**](https://github.com/AlanSong2077/BizMind) | Business-driven, self-iterating automated ML engineering |
-| [**Desensitize AI Guard**](https://github.com/AlanSong2077/Desensitize-AI-Guard) | Local privacy protection for AI workflows |
-
-## Technical toolkit
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-
-## Kaggle
-
-I use competitions as an experimental playground for mathematical optimization and machine learning. Follow my progress on [Kaggle](https://www.kaggle.com/songyinsheng).
+</div>
 
 ---
 
-<sub>Mathematical modeling · Algorithm design · Empirical validation</sub>
+## ▸ PROFILE
+
+**Operations Research & Algorithm Engineer**
+
+I develop algorithms and intelligent decision systems in the technology industry. My work focuses on mathematical optimization, machine learning, and reproducible research. I also have a soft spot for survival horror and retro pixel art.
+
+## ▸ RESEARCH INTERESTS
+
+- **Operations research** — mathematical programming, combinatorial optimization, large-scale decision systems
+- **Machine learning** — automated feature engineering, feature selection, recommendation
+- **Agentic AI** — LLM agents, memory, retrieval and tool orchestration
+- **AI for science** — data-efficient modeling, quantum circuit compilation
+
+## ▸ PROJECT ARCHIVE
+
+| Project | Focus |
+| :--- | :--- |
+| [**ADSLD**](https://github.com/AlanSong2077/ADSLD-Src-Code) | Large-scale linear programming for multi-order fulfillment |
+| [**Delivery Dispatch Simulation**](https://github.com/AlanSong2077/Delivery-dispatch-algorithm-simulation) | Delivery dispatch algorithm simulation and comparison |
+| [**BayesWait**](https://github.com/AlanSong2077/BayesWait) | Cost-aware polling for agent tool calls |
+| [**BizMind**](https://github.com/AlanSong2077/BizMind) | Business-driven automated machine learning |
+| [**Desensitize AI Guard**](https://github.com/AlanSong2077/Desensitize-AI-Guard) | Privacy protection for AI workflows |
+
+## ▸ TOOLKIT
+```text
+Python · C++ · Java · SQL
+Mathematical Programming · Machine Learning · Agent Systems
+```
+
+---
+
+<div align="center">
+
+**MODEL. OPTIMIZE. SURVIVE.**
+
+</div>
