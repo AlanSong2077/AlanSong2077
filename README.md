@@ -2,7 +2,7 @@
 
 # ALAN SONG
 
-<img src="./survival-horror-banner-v2.png" width="100%" alt="Survival horror pixel-art action scene: survivors fighting a zombie horde">
+<img src="./rpd-battle.gif" width="100%" alt="Survival horror pixel-art action scene: survivors fighting a zombie horde">
 
 **OPERATIONS RESEARCH · OPTIMIZATION · AI**
 
@@ -22,6 +22,10 @@ I develop algorithms and intelligent decision systems, with a focus on mathemati
 - **Machine learning** — automated feature engineering, feature selection, recommender systems
 - **Agentic AI** — LLM agents, memory, retrieval and tool orchestration
 - **AI for science** — data-efficient modeling, quantum circuit compilation
+
+## ▸ FIELD ACTIVITY
+
+<img src="./rpd-contributions.gif" width="100%" alt="RPD themed animated GitHub contribution calendar, snapshot 2027-01-02">
 
 ## ▸ TOOLKIT
 
