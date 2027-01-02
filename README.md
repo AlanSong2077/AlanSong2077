@@ -40,6 +40,6 @@ Mathematical Programming · Machine Learning · Agent Systems
 
 **MODEL. OPTIMIZE. SURVIVE.**
 
-<sub>R.P.D. emblem from <a href="https://prtimes.jp/main/html/rd/p/000000430.000013450.html">CAPCOM’s official 2019 press release</a>.</sub>
+<sub>R.P.D. officer patch from the <a href="https://biohazard.blowback.co.jp/uni/en/index.html">CAPCOM-supervised Resident Evil 2 uniform replica</a>.</sub>
 
 </div>
