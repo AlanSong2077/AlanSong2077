@@ -16,14 +16,16 @@
 
 **Algorithm Engineer | Operations Research & Artificial Intelligence**
 
-I work on mathematical optimization and algorithm development, with practical experience in dynamic pricing, resource allocation, logistics dispatch, and decision-making under uncertainty.
+I am an algorithm engineer at a leading technology company, working on mathematical optimization and applied AI for large-scale business problems.
 
-My research interests span mathematical programming, statistical decision-making, machine learning, and agentic AI, with an emphasis on computational efficiency and practical applications.
+My professional experience spans dynamic pricing, resource allocation, logistics dispatch, and decision-making under uncertainty.
+
+My research interests include mathematical programming, statistical decision-making, machine learning, and agentic AI, with an emphasis on computational efficiency and practical applications.
 
 ## ▸ EDUCATION
 
 - **The University of Sydney**  
-  Data science Master's Degree · 2023-2024
+  Master's Degree · 2024
 
 - **Georgia Institute of Technology**  
   College of Computing · 2021–2022
@@ -37,8 +39,10 @@ My research interests span mathematical programming, statistical decision-making
 
 ## ▸ TOOLKIT
 
-    Python · Java · SQL
-    Mathematical Optimization · Machine Learning · Agentic AI
+```text
+Python · Java · SQL
+Mathematical Optimization · Machine Learning · Agentic AI
+```
 
 ---
 
