@@ -16,14 +16,16 @@
 
 **Operations Research & Algorithm Engineer**
 
-I develop algorithms and intelligent decision systems, with a focus on mathematical optimization, machine learning, and reproducible experimentation.
+I design scalable optimization algorithms and intelligent decision systems for complex industrial problems, with practical experience in dynamic pricing, resource allocation, logistics dispatch, and decision-making under uncertainty.
+
+My research interests lie at the intersection of mathematical programming, machine learning, causal inference, and agentic AI. I am particularly interested in translating mathematical insights into efficient, reliable, and practically deployable algorithms.
 
 ## ▸ RESEARCH INTERESTS
 
-- **Operations research** — mathematical programming, combinatorial optimization, decision intelligence
-- **Machine learning** — automated feature engineering, feature selection, recommender systems
-- **Agentic AI** — LLM agents, memory, retrieval and tool orchestration
-- **AI for science** — data-efficient modeling, quantum circuit compilation
+- **Operations Research** — large-scale optimization, mathematical programming, stochastic optimization, and decomposition methods.
+- **Statistical Decision Making** — Bayesian inference, causal inference, and cost-aware decision optimization.
+- **Agentic AI** — LLM agents, memory systems, personalization, and efficient tool orchestration.
+- **Data-Centric AI** — automated feature engineering, feature selection, relational learning, and AutoML.
 
 ## ▸ TOOLKIT
 
