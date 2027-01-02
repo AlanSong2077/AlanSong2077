@@ -30,7 +30,7 @@ My research interests span mathematical programming, statistical decision making
 ## ▸ TOOLKIT
 
 ```text
-Python · C++ · Java · SQL
+Python · Java · SQL · ChatGPT
 Mathematical Programming · Machine Learning · Agent Systems
 ```
 
