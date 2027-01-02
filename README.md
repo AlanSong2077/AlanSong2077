@@ -6,9 +6,9 @@
 
 **OPERATIONS RESEARCH · OPTIMIZATION · AI**
 
-[![KAGGLE](https://img.shields.io/badge/KAGGLE-ALAN%20SONG-896722?style=for-the-badge&labelColor=151D3A&logo=kaggle&logoColor=E8C66C)](https://www.kaggle.com/songyinsheng)
-[![GOOGLE SCHOLAR](https://img.shields.io/badge/GOOGLE%20SCHOLAR-ALAN%20SONG-896722?style=for-the-badge&labelColor=151D3A&logo=googlescholar&logoColor=E8C66C)](https://scholar.google.com/citations?hl=en&user=DbLVnXwAAAAJ)
-[![ORCID](https://img.shields.io/badge/ORCID-ALAN%20SONG-896722?style=for-the-badge&labelColor=151D3A&logo=orcid&logoColor=E8C66C)](https://orcid.org/0009-0001-1423-0275)
+[![KAGGLE](https://img.shields.io/badge/KAGGLE-151D3A?style=for-the-badge&logo=kaggle&logoColor=E8C66C)](https://www.kaggle.com/songyinsheng)
+[![GOOGLE SCHOLAR](https://img.shields.io/badge/GOOGLE%20SCHOLAR-151D3A?style=for-the-badge&logo=googlescholar&logoColor=E8C66C)](https://scholar.google.com/citations?hl=en&user=DbLVnXwAAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-151D3A?style=for-the-badge&logo=orcid&logoColor=E8C66C)](https://orcid.org/0009-0001-1423-0275)
 
 </div>
 
