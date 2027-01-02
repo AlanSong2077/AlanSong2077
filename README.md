@@ -38,6 +38,6 @@ Mathematical Programming · Machine Learning · Agent Systems
 
 **MODEL. OPTIMIZE. SURVIVE.**
 
-<sub>R.P.D. emblem from <a href="https://www.pngitem.com/middle/immwJm_re2-remake-rpd-logo-raccoon-city-police-logo/">Resident Evil 2 Remake</a>.</sub>
+<sub>R.P.D. emblem from <a href="https://prtimes.jp/main/html/rd/p/000000430.000013450.html">CAPCOM’s official 2019 press release</a>.</sub>
 
 </div>
