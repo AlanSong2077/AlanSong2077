@@ -16,9 +16,9 @@
 
 **Operations Research & Algorithm Engineer**
 
-I design scalable optimization algorithms and intelligent decision systems for complex industrial problems, with practical experience in dynamic pricing, resource allocation, logistics dispatch, and decision-making under uncertainty.
+I work on mathematical optimization and algorithm development, with practical experience in dynamic pricing, resource allocation, logistics dispatch, and decision-making under uncertainty.
 
-My research interests lie at the intersection of mathematical programming, machine learning, causal inference, and agentic AI. I am particularly interested in translating mathematical insights into efficient, reliable, and practically deployable algorithms.
+My research interests span mathematical programming, statistical decision making, machine learning, and agentic AI, with an emphasis on computational efficiency and practical applications.
 
 ## ▸ RESEARCH INTERESTS
 
