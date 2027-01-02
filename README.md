@@ -7,6 +7,8 @@
 **OPERATIONS RESEARCH · OPTIMIZATION · AI**
 
 [![KAGGLE](https://img.shields.io/badge/KAGGLE-ALAN%20SONG-9C2029?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/songyinsheng)
+[![GOOGLE SCHOLAR](https://img.shields.io/badge/GOOGLE%20SCHOLAR-ALAN%20SONG-9C2029?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=DbLVnXwAAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-ALAN%20SONG-9C2029?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-1423-0275)
 
 </div>
 
