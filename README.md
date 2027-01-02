@@ -25,10 +25,13 @@ My research interests include mathematical programming, statistical decision-mak
 ## ▸ EDUCATION
 
 - **The University of Sydney**  
-  Master's Degree · 2024
+  School of Computer Science  
+  Master of Data Science · 2023-2024
 
 - **Georgia Institute of Technology**  
   College of Computing · 2021–2022
+
+
 
 ## ▸ RESEARCH INTERESTS
 
